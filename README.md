@@ -30,6 +30,7 @@ Security card games help train your skills and enable discussions for various ar
 
 - [Backdoors & Breaches](https://www.blackhillsinfosec.com/projects/backdoorsandbreaches/) - An incident response card game. It helps you conduct incident response tabletop exercises and learn attack tactics, tools, and methods.
 - [Defensomania](https://github.com/Karneades/Defensomania) - An incident response card game for security monitoring and incident response teams to discuss priorities, possible response actions and attack scenarios.
+- [Incident Tabletop Micro-SaaS Kit](https://github.com/NlDev-hub/incident-tabletop-micro-saas-kit) - A small synthetic tabletop facilitation pack for a 30-minute first incident-response discussion.
 
 ## Threat Modeling
 
